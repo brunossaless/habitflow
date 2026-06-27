@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HabitFlow Coach</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header__brand">
+        <span class="header__logo">🌿</span>
+        <div>
+          <h1>HabitFlow Coach</h1>
+          <p class="header__subtitle">Seu coach de hábitos com IA</p>
+        </div>
+      </div>
+      <div class="header__actions">
+        <button type="button" class="btn-icon" id="btn-settings" title="Configurações">⚙️</button>
+        <div class="header__status" id="health-status">
+          <span class="dot dot--loading"></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="settings hidden" id="settings">
+      <label for="user-id">User ID</label>
+      <div class="row">
+        <input type="text" id="user-id" value="550e8400-e29b-41d4-a716-446655440000" />
+        <button type="button" class="btn btn--ghost btn--sm" id="btn-seed">Demo</button>
+      </div>
+      <button type="button" class="btn btn--ghost btn--sm btn--clear" id="btn-clear-chat">Limpar conversa</button>
+    </section>
+
+    <section class="chat">
+      <div class="chat__messages" id="chat-messages"></div>
+
+      <div class="chat__typing hidden" id="chat-typing">
+        <span class="typing-dot"></span>
+        <span class="typing-dot"></span>
+        <span class="typing-dot"></span>
+        <span class="typing-label">Agentes processando…</span>
+      </div>
+
+      <div class="chat__quick" id="chat-quick">
+        <button type="button" class="chip" data-msg="Corri 5km em 32 minutos e bebi 2L de água">Check-in</button>
+        <button type="button" class="chip" data-msg="Como estão meus hábitos esta semana?">Análise</button>
+        <button type="button" class="chip" data-msg="Carregar demo">Demo</button>
+        <button type="button" class="chip" data-msg="Ajuda">Ajuda</button>
+      </div>
+
+      <form class="chat__input" id="form-chat">
+        <input
+          type="text"
+          id="chat-message"
+          placeholder="Conte como foi seu dia ou peça uma análise…"
+          autocomplete="off"
+        />
+        <button type="submit" class="btn-send" id="btn-send" aria-label="Enviar">↑</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
